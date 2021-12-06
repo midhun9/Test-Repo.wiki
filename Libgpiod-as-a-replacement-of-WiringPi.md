@@ -13,5 +13,14 @@ Reference to the following can be found [here](https://git.kernel.org/pub/scm/li
 3. gpiod_line_request_input()/gpiod_line_request_output(): These functions request the use of line as an input or output.
 4. gpiod_line_get_value(): This function reads the value of an input GPIO line.
 5. gpiod_line_set_value(): This function set the value of an output GPIO line.
-6. gpiod_line_release(): This function releases the line when the work with GPIO is done.
-7. gpiod_chip_close(): This function closes the chip when the work with GPIO's belonging to that particular chip is done.
+6. gpiod_line_release(): This function releases the line when the work with GPIO is done. 
+7. gpiod_chip_close(): This function closes the chip when the work with GPIO's belonging to that particular chip is done
+
+## libgpiod functions equivalent to wiringPi package functions
+1.   pinMode(GPIO, mode):  This function sets a GPIO pin to an input/output. This can be replaced with gpiod_line_request_input()/gpiod_line_request_output() as mentioned above.
+2. digitalWrite(GPIO, value): This function sets the value of a GPIO pin to high or low. This can be replaced with the gpiod_line_set_value().
+3. digitalRead(GPIO, value): This function reads the value of a GPIO pin. This can be replaced with gpiod_line_get_value().
+4. For all other functions in the wiringPi.c and wiringPi.h files [here](https://github.com/WiringPi/WiringPi/tree/master/wiringPi). Check the functions which are required for a specific project and replace them with the functions mentioned in the above section.
+
+## Makefile
+Make sure to add -lgpiod as an LDFLAG in your makefile. 
