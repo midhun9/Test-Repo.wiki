@@ -12,6 +12,7 @@
 2. Once the bootable image is obtained and loaded into the Raspberry Pi, type `cd /usr/lib` in the terminal. 
 3. Type `ls` in the same directory and verify libgpiod is installed into the target system. It should look like the image below.
 
+![](https://github.com/midhun9/Test-Repo/blob/main/libraries.png)
 
 ## libgpiod Library Commands:
 
