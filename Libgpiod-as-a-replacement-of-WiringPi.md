@@ -36,7 +36,7 @@ Reference to the following can be found [here](https://git.kernel.org/pub/scm/li
 1.   pinMode(GPIO, mode):  This function sets a GPIO pin to an input/output. This can be replaced with gpiod_line_request_input()/gpiod_line_request_output() as mentioned above.
 2. digitalWrite(GPIO, value): This function sets the value of a GPIO pin to high or low. This can be replaced with the gpiod_line_set_value().
 3. digitalRead(GPIO, value): This function reads the value of a GPIO pin. This can be replaced with gpiod_line_get_value().
-4. For all other functions in the wiringPi.c and wiringPi.h files [here](https://github.com/WiringPi/WiringPi/tree/master/wiringPi). Check the functions which are required for a specific project and replace them with the functions mentioned in the above section.
+4. For all other functions in the wiringPi.c and wiringPi.h files [here](https://github.com/WiringPi/WiringPi/tree/master/wiringPi). Check the functions which are required for a specific project and replace them with the functions mentioned in the above section.  
 An example code for blinking an led with the help of libgpiod function is [here](https://github.com/cu-ecen-aeld/final-project-support-midhun-venkat/tree/master/led)
 
 ## Makefile
